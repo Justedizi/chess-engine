@@ -1,0 +1,118 @@
+# ---------------------------------------------------------------------------
+# Build directories (CMake presets, IDEs, ad-hoc)
+# ---------------------------------------------------------------------------
+build/
+out/
+_build/
+cmake-build-*/
+Debug/
+Release/
+RelWithDebInfo/
+MinSizeRel/
+x64/
+x86/
+CMakeFiles/
+Testing/
+
+# ---------------------------------------------------------------------------
+# CMake generated files (in-source builds)
+# ---------------------------------------------------------------------------
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+install_manifest*.txt
+CPackConfig.cmake
+CPackSourceConfig.cmake
+build.ninja
+rules.ninja
+.ninja_deps
+.ninja_log
+.ninja_log.*
+compile_commands.json
+CMakeUserPresets.json
+
+# ---------------------------------------------------------------------------
+# C++ build artifacts: objects, modules, precompiled headers, dependencies
+# ---------------------------------------------------------------------------
+*.o
+*.obj
+*.lo
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.dwo
+*.d
+*.su
+*.pch
+*.gch
+*.pcm
+*.gcm
+*.bmi
+*.cmi
+*.ifc
+
+# ---------------------------------------------------------------------------
+# Project executables and firmware images (when built outside build/)
+# ---------------------------------------------------------------------------
+/chess_uci
+/chess_bench
+/chess_tests
+/chess_firmware
+*.elf
+*.axf
+*.bin
+*.hex
+*.ihex
+*.srec
+*.uf2
+*.map
+*.lst
+*.list
+*.dis
+
+# ---------------------------------------------------------------------------
+# Test, coverage and sanitizer output
+# ---------------------------------------------------------------------------
+*.gcno
+*.gcda
+*.gcov
+*.profraw
+*.profdata
+coverage/
+lcov.info
+*.log
+
+# ---------------------------------------------------------------------------
+# Tooling caches
+# ---------------------------------------------------------------------------
+.cache/
+.clangd/
+.venv/
+__pycache__/
+*.py[cod]
+
+# ---------------------------------------------------------------------------
+# Editors and OS noise
+# ---------------------------------------------------------------------------
+.idea/
+.vscode/
+*.code-workspace
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------------------------------------------------------------------
+# Crash dumps / debug symbols
+# ---------------------------------------------------------------------------
+/core
+core.[0-9]*
+*.stackdump
+*.dSYM/
