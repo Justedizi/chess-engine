@@ -1,0 +1,19 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "win-clang",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/win-clang",
+      "cacheVariables": {
+        "CMAKE_CXX_COMPILER": "C:/Program Files/LLVM/bin/clang++.exe"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "win-clang",
+      "configurePreset": "win-clang"
+    }
+  ]
+}
